@@ -1,0 +1,10 @@
+[project]
+name = "data-specifications"
+version = "0.1.0"
+description = "Contains utilities for data contract specifications using the `datacontractcli` library and provides a paradigm extend `datacontractcli` support by splitting an arbitrary database into `datacontractcli` readable components"
+readme = "README.md"
+requires-python = "==3.11.5"
+dependencies = [
+    "datacontract-cli[all]>=0.10.34",
+    "ipykernel>=6.30.1",
+]
